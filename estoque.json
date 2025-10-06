@@ -1,0 +1,37 @@
+{
+    "Spotify 3 meses (link)": {
+        "quantidade": 5,
+        "valor": 0.5,
+        "canal_id": 1416794385621979238
+    },
+    "Youtube Premium": {
+        "quantidade": 2,
+        "valor": 1.9,
+        "canal_id": 1416794385621979244
+    },
+    "Canva Pro 1 mês": {
+        "quantidade": 2,
+        "valor": 0.65,
+        "canal_id": 1416794385256808588
+    },
+    "Netflix ADM": {
+        "quantidade": 0,
+        "valor": 15.0,
+        "canal_id": 1416794385466654829
+    },
+    "Disney Plus mensal": {
+        "quantidade": 0,
+        "valor": 2.6,
+        "canal_id": 1416794385466654823
+    },
+    "Conta nitrada mensal": {
+        "quantidade": 0,
+        "valor": 4.99,
+        "canal_id": 1424183383952588880
+    },
+    "Nitro unchecked": {
+        "quantidade": 80,
+        "valor": 0.1,
+        "canal_id": 1424183383952588880
+    }
+}
